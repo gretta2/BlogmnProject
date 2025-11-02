@@ -1,0 +1,21 @@
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/blogmn
+    username: postgres
+    password: 29600
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: blogmn
+
+server:
+  port: 8080
